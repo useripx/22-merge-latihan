@@ -3,14 +3,20 @@
 # 🔀 Merge Sorted Lists (Latihan)
 
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+
 ![Repo Size](https://img.shields.io/github/repo-size/useripx/22-Merge-Latihan?style=for-the-badge&color=blue)
+
 ![Version](https://img.shields.io/badge/Version-1.0-blue?style=for-the-badge)
+
 ![License](https://img.shields.io/badge/License-Free-green?style=for-the-badge)
+
 ![Status](https://img.shields.io/badge/Status-Selesai-brightgreen?style=for-the-badge)
+
 ![Semester](https://img.shields.io/badge/Semester-1-blueviolet?style=for-the-badge)
 
-**Latihan implementasi algoritma dasar untuk menggabungkan dua list (*array*) dengan teknik Merge.**
+**Latihan implementasi algoritma dasar untuk menggabungkan dua list (*array*) dengan teknik Merge.** 
 
 *Dibuat oleh Yogi Ario Pratama — NPM: 2313020004 — Proyek Semester 1*
 
@@ -18,54 +24,86 @@
 
 </div>
 
-## 📖 Deskripsi
+# Deskripsi
 
-**Proyek 22 (Merge Latihan)** adalah program sederhana Python yang berfokus melatih logika pemrograman terkait manipulasi list (*array*). Program ini memiliki modul kustom yang memuat fungsi `merge_list()` untuk mengurutkan (menggunakan fungsi standar Python `sorted()`) dan mensimulasikan proses penggabungan dari dua list terpisah menggunakan dua penunjuk indeks (pointer `p` dan `o`).
+**Proyek 22 (Merge Latihan)** adalah program sederhana berbasis Python yang difokuskan pada pemahaman logika pemrograman, khususnya pada manipulasi list atau *array*. Program ini memiliki modul kustom yang melakukan pengurutan elemen dengan `sorted()` dan simulasi penggabungan (merge) dua list.
 
-Meskipun pada kode sumber akhirnya yang di-*return* adalah masing-masing list yang telah terurut, logika di dalamnya sudah mendemonstrasikan proses *merge* elemen per elemen.
+## Fitur Utama
 
-## ✨ Fitur Utama
+- 🧠 **Logika Two-Pointer** — Menggabungkan dua array yang diurutkan menggunakan penunjuk indeks `p` dan `o` pada sebuah `while` loop.
+- 📦 **Sistem Modularisasi** — Memisahkan proses pemrosesan (`merges.py`) dari skrip penjalanan aplikasi (`play.py`).
 
-- 🧠 **Logika Two-Pointer** — Menggunakan dua penunjuk indeks (`p` dan `o`) dengan *while-loop* untuk membandingkan nilai pada `list1` dan `list2`.
-- 📦 **Sistem Modular** — Fungsi utama berada di `merges.py` yang kemudian diimpor (*import*) dan dipanggil dari skrip eksekusi `play.py`.
-- 🧮 **Manipulasi List** — Mendemonstrasikan penggunaan kondisi `if/else`, penambahan item dengan `.append()`, dan pengurutan awal dengan `sorted()`.
-
-## 📁 Struktur Proyek
+## Struktur Project
 
 ```
 22 merge latihan/
-├── merges.py       # Modul utama berisi definisi fungsi merge_list
-└── play.py         # Skrip eksekusi / runner untuk menguji modul
+├── merges.py       # Modul fungsi
+├── play.py         # Skrip eksekusi / runner
+└── __pycache__/    # Cache eksekusi Python
 ```
 
-## 🚀 Cara Menjalankan
-
-### Prasyarat
-Proyek ini berjalan murni menggunakan standard library bawaan Python. Tidak diperlukan library eksternal. Pastikan Anda memiliki Python versi 3.x di komputer Anda.
-
-### Menjalankan Program
-1. Buka terminal atau Command Prompt.
-2. Arahkan *working directory* ke folder proyek ini.
-3. Eksekusi skrip `play.py` dengan perintah:
+## Cara Menjalankan
 
 ```bash
 python play.py
 ```
 
-### Penjelasan Output
-Saat dieksekusi, terminal pertama-tama akan mencetak identitas pembuat (dari `merges.py`). Lalu, program akan memproses dua list acak:
-- `l1 = [74, 53, 87, 66, 90, 6]`
-- `l2 = [22, 55, 10, 9, 89, 71]`
+## Prasyarat
 
-Kemudian menampilkan list `l1` dan `l2` dalam keadaan terurut.
+- Terinstal **Python 3.x** di sistem operasi Windows, Linux, atau macOS.
+- Tidak dibutuhkan library eksternal (menggunakan `Standard Library` bawaan).
 
-## 🛠️ Teknologi
+## Screenshot (jika ada)
 
-| Komponen | Detail |
-|----------|--------|
-| Bahasa | Python 3.x |
-| Algoritma | Merge Simulation (Two-pointer array traversal) |
-| Konsep | Modular Programming (`import` mechanism) |
+*(Belum ada GUI, berjalan via antarmuka Command Line/Terminal)*
+
+### Menjalankan Program
+
+Buka terminal pada direktori program, lalu jalankan `python play.py`.
+
+### Output
+
+Program akan mencetak data list pertama (`l1`) dan kedua (`l2`) dalam keadaan yang sudah terurut.
+Contoh:
+```text
+l1:  [6, 53, 66, 74, 87, 90]
+l2:  [9, 10, 22, 55, 71, 89]
+```
+
+### Penutup  
+
+Latihan ini memberikan pemahaman dasar tentang teknik iterasi berantai yang merupakan fondasi fundamental dalam algoritma pengurutan *Merge Sort*.
+
+### Debugging
+
+Anda dapat menyematkan sintaks `print()` di dalam blok fungsi `while` pada berkas `merges.py` untuk mengamati pergerakan nilai pointer secara *real-time*.
+
+### Testing
+
+Jalankan serangkaian skenario pengujian dengan memasukkan berbagai macam nilai elemen `l1` dan `l2` yang beragam pada `play.py`.
+
+### Performance
+
+Sangat efisien dan cepat (mengacu pada operasi O(n) selama iterasi *pointer traversal* dan O(n log n) untuk *built-in Timsort*).
+
+### Security
+
+Tidak terdapat input dinamis dari pengguna via *Command Line*, mengurangi risiko *Command Injection*. Kode berjalan secara luring.
+
+### Documentation
+
+Seluruh fungsionalitas dan logika perulangan telah diuraikan pada berkas ini. 
+
+### Teknologi
+- **Python 3.x** (Bawaan Standard Library Python)
+
+---
+
+# Sumber Belajar
+
+- [Dokumentasi Resmi Python](https://docs.python.org/3/)
+- [GeeksforGeeks - Merge Sort](https://www.geeksforgeeks.org/merge-sort/)
+- [W3Schools Python Arrays](https://www.w3schools.com/python/python_arrays.asp)
 
 ## 👤 Author & Kontak
 
